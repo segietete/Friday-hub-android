@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+<title id="title">FRIDAY · Reactor en espera</title>
+<desc id="desc">Diseño conceptual del panel. Anillos segmentados turquesa rodean un núcleo luminoso. El micrófono está inactivo.</desc>
+<defs>
+ <radialGradient id="bg"><stop stop-color="#10465d"/><stop offset=".58" stop-color="#081e2f"/><stop offset="1" stop-color="#050e19"/></radialGradient>
+ <radialGradient id="light"><stop stop-color="white"/><stop offset=".43" stop-color="#c5ffff"/><stop offset=".7" stop-color="#51f8ee"/><stop offset="1" stop-color="#0677a6"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#709fb4" opacity=".22"/></pattern>
+ <g id="blade" stroke-linejoin="round"><path d="M-17 -161 L16 -161 25 -124 10 -112 -10 -112Z" fill="#123d54" stroke="#52bcca"/><path d="M-12 -153 H10 L16 -130 6 -121 H-6Z" fill="#071729"/><path d="M-6 -148 H5 L8 -132 H-4Z" fill="#73f5e5"/></g>
+ <g id="quarter"><use href="#blade"/><use href="#blade" transform="rotate(22.5)"/><use href="#blade" transform="rotate(45)"/><use href="#blade" transform="rotate(67.5)"/></g>
+</defs>
+<rect width="1200" height="510" fill="#050e19"/>
+<circle cx="785" cy="255" r="380" fill="url(#bg)"/>
+<rect width="1200" height="510" fill="url(#grid)"/>
+<g transform="translate(785 255)" fill="none" stroke="#4ed9de">
+ <circle r="226" opacity=".3"/><circle r="211" stroke-width="8" stroke-dasharray="1 5.63"/>
+ <circle r="196" stroke="#1b485f" stroke-width="14"/><circle r="196" stroke-width="4" stroke-dasharray="190 118" transform="rotate(-27)"/>
+ <circle r="177" stroke="#afffff" stroke-dasharray="35 11.34" stroke-width="3"/>
+ <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+ <circle r="104" stroke-width="4"/><circle r="94" stroke-width="10" stroke-dasharray="3 3.15" stroke="#a1fffa"/>
+ <circle r="80" fill="#05172a"/><circle r="69" stroke-width="3" stroke-dasharray="88 20.385"/>
+ <circle r="56" fill="url(#light)" stroke="#dfffff" stroke-width="4"/>
+</g>
+<g font-family="DejaVu Sans, sans-serif" fill="#eaffff">
+ <text x="86" y="146" font-size="18" letter-spacing="5" fill="#72dfdc">HUB ANDROID</text>
+ <text x="80" y="242" font-size="84" font-weight="bold" letter-spacing="5">FRIDAY</text>
+ <path d="M86 277 H443" stroke="#336479"/><circle cx="96" cy="323" r="8" fill="#59e5d7"/>
+ <text x="121" y="331" font-size="25">En espera</text>
+ <text x="86" y="373" font-size="20" fill="#adcad9">Micrófono inactivo</text>
+</g></svg>

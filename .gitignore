@@ -5,3 +5,10 @@
 /docs/*
 !/docs/audio.md
 !/docs/pruebas.md
+!/docs/mcp.md
+!/docs/conectores.md
+!/docs/integracion.md
+!/docs/kiosco.md
+!/assets/
+/assets/*
+!/assets/reactor.svg

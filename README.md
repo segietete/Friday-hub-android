@@ -4,6 +4,24 @@ Proyecto para usar un teléfono Android como terminal de voz de FRIDAY. La prime
 
 **V1.3 · Fases 0 y 1 · Diseño y protocolo de validación**
 
+![Reactor de FRIDAY en espera, diseño de referencia](assets/reactor.svg)
+
+[Modo app y kiosco en Android](docs/kiosco.md) · Instalación, pantalla completa, reactor de voz y salida segura.
+
+## Cómo trabaja FRIDAY con otros servicios
+
+«¿Qué tengo mañana?» requiere leer un calendario. «Recuérdamelo en diez minutos» puede significar crear una tarea o hacer sonar el teléfono. FRIDAY debe distinguir qué resultado se espera antes de elegir una herramienta.
+
+El **Model Context Protocol (MCP)** permite a una aplicación descubrir herramientas y llamarlas con argumentos estructurados. Cada conector traduce una operación concreta al servicio correspondiente. El catálogo depende de la sesión y de los permisos concedidos.
+
+| Guía | Qué encontrarás |
+| --- | --- |
+| [De la petición al resultado](docs/mcp.md) | Arquitectura, negociación MCP, mensajes JSON-RPC y errores |
+| [Conectores de FRIDAY](docs/conectores.md) | Agenda, tareas, correo, alarmas, domótica, energía y Hermes |
+| [Integración y pruebas](docs/integracion.md) | Flujo de referencia en n8n, permisos, privacidad y pruebas con datos ficticios |
+
+Las guías describen las operaciones que ofrecen los conectores y cómo validarlas. El repositorio contiene documentación. Clonarlo no conecta cuentas ni instala un servidor MCP. La disponibilidad de cada herramienta en el modo de voz de Android debe comprobarse por separado.
+
 Esta edición pública recoge el diseño y las pruebas previstas. La compatibilidad física está pendiente de verificación. La aplicación Kotlin y el gateway para Android se desarrollarán en fases posteriores.
 
 ## Dos vías de voz independientes
